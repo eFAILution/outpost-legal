@@ -2,65 +2,86 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Outpost - Support</title>
-<style>
-  body { font-family: -apple-system, system-ui, sans-serif; max-width: 700px; margin: 0 auto; padding: 20px; background: #0D1B0E; color: #C8E6C9; line-height: 1.6; }
-  h1 { color: #E8F5E9; }
-  h2 { color: #52B788; margin-top: 2em; }
-  h3 { color: #A5D6A7; }
-  a { color: #52B788; }
-  .updated { color: #6B8F71; font-size: 0.9em; }
-  .back { display: inline-block; margin-bottom: 1em; color: #52B788; text-decoration: none; }
-  .back:hover { text-decoration: underline; }
-  .contact-box { background: rgba(82, 183, 136, 0.08); border: 1px solid #2D5A3D; border-radius: 8px; padding: 20px; margin: 1em 0; }
-  .faq-q { color: #A5D6A7; font-weight: 600; margin-top: 1.5em; margin-bottom: 0.5em; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Outpost Support</title>
+<meta name="description" content="Delete your account, fix sign-in or the camera view, use a promo code, or email us.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="back" href="index.html">&larr; Back</a>
-<h1>Outpost Support</h1>
-<p class="updated">We're here to help</p>
+<header><a class="home" href="index.html">Outpost</a></header>
 
-<div class="contact-box">
-<h3>Contact Us</h3>
-<p>For help, privacy or legal questions: <a href="mailto:hello@efailution.com">hello@efailution.com</a></p>
-<p>We aim to respond within 48 hours.</p>
-</div>
+<main>
+<h1>Support</h1>
+<p class="intro">Pick a question, or email <a href="mailto:hello@efailution.com">hello@efailution.com</a>. We aim to respond within 48 hours.</p>
 
-<h2>Frequently Asked Questions</h2>
-
-<p class="faq-q">How do I create an account?</p>
-<p>Download Outpost from the App Store and sign in with Apple, Google, or Facebook. No separate password is needed.</p>
-
-<p class="faq-q">How does the AR view work?</p>
-<p>Point your camera at your surroundings and Outpost will overlay nearby points of interest, trails, and campgrounds in augmented reality. Make sure location services and camera access are enabled.</p>
-
-<p class="faq-q">How do I earn badges and points?</p>
-<p>Visit points of interest, check in at campgrounds, create new POIs, and write reviews. Each activity earns points and contributes toward badges.</p>
-
-<p class="faq-q">How do I redeem a campground promo code?</p>
-<p>Go to the campground's page in the App, tap "Redeem Code", and enter the code provided by the campground partner.</p>
-
-<p class="faq-q">How do I manage my subscription?</p>
-<p>Subscriptions are managed through your device's Settings > Apple ID > Subscriptions. You can upgrade, downgrade, or cancel at any time.</p>
-
-<p class="faq-q">How do I delete my account?</p>
-<p>Go to Account Settings in the App and tap "Delete Account". This will permanently remove your account and all associated data within 30 days.</p>
-
-<p class="faq-q">The AR view isn't working. What should I do?</p>
-<p>Make sure your device supports ARKit, your camera permissions are enabled, and you're in a well-lit area. Restart the App if issues persist.</p>
-
-<p class="faq-q">I found incorrect information at a point of interest.</p>
-<p>Tap the POI and select "Report" to flag inaccurate information. Our community moderators will review it.</p>
-
-<h2>App Requirements</h2>
-<ul>
-<li>iOS 16.0 or later</li>
-<li>iPhone with ARKit support</li>
-<li>Location services enabled</li>
-<li>Camera access for AR features</li>
-<li>Internet connection required</li>
+<nav aria-label="Questions">
+<ul class="links">
+<li><a href="#delete-account">Delete my account</a></li>
+<li><a href="#your-data">Get a copy of my data</a></li>
+<li><a href="#sign-in">I can't sign in</a></li>
+<li><a href="#camera-view">The camera view isn't working</a></li>
+<li><a href="#promo-code">Use a promo code</a></li>
+<li><a href="#premium">Premium and billing</a></li>
+<li><a href="#notifications">Stop notifications</a></li>
+<li><a href="#report">Report a place, photo or review</a></li>
+<li><a href="#points">Earn points and badges</a></li>
+<li><a href="#offline">Use Outpost without a signal</a></li>
 </ul>
+</nav>
+
+<h2 id="delete-account">Delete my account</h2>
+<ol>
+<li>In the app, go to <strong>Profile</strong>, then <strong>Account Settings</strong>.</li>
+<li>Scroll to the bottom and tap <strong>Delete Account</strong>, then <strong>Continue</strong>.</li>
+<li>Type <strong>DELETE</strong> and tap <strong>Delete Forever</strong>.</li>
+</ol>
+<p>This happens right away and can't be undone. Your profile, badges, reviews, check-ins, saved places and messages are removed.</p>
+<p>Places and photos you added, including photos in reviews, can stay without your name. Email us if you want those removed too.</p>
+<p>Can't sign in, or see an error? Email us from the address on your account and we'll delete it for you. If you signed in with Apple's Hide My Email, tell us.</p>
+
+<h2 id="your-data">Get a copy of my data</h2>
+<p>Email us from the address on your account and ask for a copy. The <a href="privacy.html">privacy policy</a> explains what we keep.</p>
+
+<h2 id="sign-in">I can't sign in</h2>
+<p>Use the same button you used the first time: Apple, Google or Facebook. You need a signal to sign in.</p>
+
+<h2 id="camera-view">The camera view isn't working</h2>
+<ol>
+<li>In your iPhone's Settings, find Outpost. Turn on <strong>Camera</strong> and <strong>Location</strong>.</li>
+<li>Go back to the <strong>AR View</strong> tab and turn around slowly. Places may be behind you.</li>
+<li>Still nothing? Close the app fully and start it again.</li>
+</ol>
+<p>Use the markers as a rough guide only. Use the map to find your way.</p>
+
+<h2 id="promo-code">Use a promo code</h2>
+<p>Go to <strong>Profile</strong> and find <strong>Promo Code</strong>. Type the code from your campground and tap <strong>Redeem</strong>.</p>
+
+<h2 id="premium">Premium and billing</h2>
+<p>You can't buy Premium yet, so there is nothing to cancel. A campground promo code gives you Premium for a set time, and it ends by itself.</p>
+
+<h2 id="notifications">Stop notifications</h2>
+<p><strong>All of them:</strong> in your iPhone's Settings, go to <strong>Notifications</strong>, then <strong>Outpost</strong>, and turn them off.</p>
+<p><strong>From one campground:</strong> go to the page of the campground you saved and tap the bell at the top.</p>
+
+<h2 id="report">Report a place, photo or review</h2>
+<ul>
+<li><strong>Photo:</strong> tap it, then tap <strong>Report</strong>.</li>
+<li><strong>Review:</strong> tap <strong>Report</strong> on the review.</li>
+<li><strong>Place:</strong> scroll down its page and tap <strong>Report this place</strong>.</li>
+</ul>
+
+<h2 id="points">Earn points and badges</h2>
+<p>Check in at campgrounds, add places, write reviews and report the phone signal. You need to be at the campground to check in.</p>
+
+<h2 id="offline">Use Outpost without a signal</h2>
+<p>Places you have already loaded stay on your phone. You can also add a place, and it uploads when you have a signal again. Signing in and check-ins need a connection.</p>
+</main>
+
+<footer>
+<a href="support.html" aria-current="page">Support</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+</footer>
 </body>
 </html>
